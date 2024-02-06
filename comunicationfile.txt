@@ -1,0 +1,52 @@
+My vivino Project is data analysis Project which Consist of Scraping data from The vivino website
+Use the scraped data to make analysis amd Building a machine learning methode that
+can be used predict wine rating values which will help us Improve the recommendation
+system of the vivino website.
+
+The Laibries used for this project:
+-numpy
+-pandas
+-requests
+-seaborn
+-matplotlib
+-seaklearn
+
+The first part of this project was to analyse the vivino website and navigate in their
+wine page to see how it functions. we had to use the API end point method to scrape data from the vivino 
+website. From there we had analyse the website networks to get the the API link of the wine page in the 
+vivino website. Then we had to scrape the wine usefull informations that could help us in building our dataset
+i.e (wine name, wine id, wineray name, wine ratings, ....).
+
+We could see from there that the we did not have informations on users website usage.
+we had to get all the users reviews and notes(coomments) of each wine then merge with the previous data we've collected
+to have our full dataset.
+
+The data set we have have to store it in a csv file to use the data from there to avoid us scrape data each time we want to 
+continous our work.
+
+We read the data from the csv file and cleaned it i.e removing all the rows containing null values or NAN (empty spaces)
+From there we had to explore our cleaned data. i.e
+ getting the nomber of rows and columns our data set has.
+ getting the statistical vlues of each column containing numerical values.
+
+we had to visualise our data(numerical) with a histograme to see the relation and partern between the 
+different columns.
+
+Calculating the correlation Coefitients of the dataset
+plot a Heatmap of the correlation values to see the strengh and direction of relationship between variables.
+we had to plot a scattered matrics of the vivno data set to se how each variable interact with the other.
+we had to go in detail and plot scattered plot between two or three variables to see how they interact each other.
+
+we Calculated the Mean rating values and plotted a Bah chart to see the distribition of rating values with each wine.
+we went foward to plot the Bah chart to see the distribition of Prices of each wine
+And also the distribution of price in each winery.
+
+We went foward Calculating the dominance of each wine and visualised it in a pie chart to see the wine which should be highly recommended for users.
+ we plotted the distribution of each region in the different countries(it ws not neccessary vut could help use see from which region a win is and fro there the wine also)
+ we also plotted the distribution of wine by regions 
+ and also wineries by country.
+
+The Dataset was use to train a model that was used to predict users ratings values. Our Model was then evaluated to see the performance of it which gave us a "1.0" which we can saw is an optimal score
+
+AS conclusion, from all the analysis made we can Improve the wine recommendation system of the vivino website by proposing the to
+Users the wine with the high domination rate or the high user ratinds values.
