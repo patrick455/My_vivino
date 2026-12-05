@@ -18,6 +18,7 @@
     From here we can take decisions.
 ## Installation
  How to install your project? npm install? make? make re?
+    Clone the repository and install all pinned dependencies in an isolated Python environment for full portability:
     Here we just have to run in cell by cell and have the output in each stage Since it in a jupyter notebook.
 ## Usage
  How does it work?
